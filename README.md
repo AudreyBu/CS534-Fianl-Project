@@ -17,12 +17,7 @@ evaluation. One model and one seed comprise 24 runs; all four models comprise
 
 ## 1. Environment
 
-Python 3.10 or newer is required. On a server:
-
-```bash
-bash server/setup.sh
-source .venv/bin/activate
-```
+Python 3.10 or newer is required.
 
 `segmentation-models-pytorch>=0.5.0,<0.7` is used because the supplied U-Net++
 fusion implementation explicitly traverses the library's dense decoder
@@ -177,21 +172,3 @@ Fusion models optimize classification loss plus available-mask segmentation
 loss. Sequential models first select a segmenter by source-validation Dice,
 freeze it, and then select the classifier by source-validation patient AUROC.
 Target-scanner data are used only for final evaluation.
-
-## Repository scope
-
-Intentionally excluded: raw dataset files, all generated results and model
-checkpoints, FPN/VGG and other architectures, hyperparameter-tuning scripts,
-notebooks, reports, slides, prior handoff packages, caches, and temporary
-files. The repository is local only; no remote or GitHub repository is created
-or modified by these scripts.
-
-## Tests
-
-```bash
-pytest -q
-```
-
-The focused suite checks fold separation, metrics, loss behavior, model output
-shapes, the supplied U-Net++ fusion feature dimensions, result compatibility,
-and the 24/96-job matrix counts.
