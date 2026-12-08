@@ -1,0 +1,15 @@
+split,scanner,label,Images,Patients
+test,GE Logiq 7 @10-14MHz,0,617,327
+test,GE Logiq 7 @10-14MHz,1,285,161
+train,GE Logiq 5 @10-12MHz,0,448,280
+train,GE Logiq 5 @10-12MHz,1,193,112
+train,Toshiba Aplio 300 @12-14 MHz,0,58,30
+train,Toshiba Aplio 300 @12-14 MHz,1,55,28
+train,U-Systems @10-14MHz,0,12,6
+train,U-Systems @10-14MHz,1,9,5
+val,GE Logiq 5 @10-12MHz,0,118,70
+val,GE Logiq 5 @10-12MHz,1,50,28
+val,Toshiba Aplio 300 @12-14 MHz,0,13,7
+val,Toshiba Aplio 300 @12-14 MHz,1,13,7
+val,U-Systems @10-14MHz,0,2,2
+val,U-Systems @10-14MHz,1,2,1

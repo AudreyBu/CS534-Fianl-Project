@@ -1,0 +1,7 @@
+target_scanner,mask_level,masked_patients,training_patients,actual_percent
+U-Systems @10-14MHz,0,0,841,0.0
+U-Systems @10-14MHz,10,84,841,9.988109393579073
+U-Systems @10-14MHz,25,211,841,25.089179548156956
+U-Systems @10-14MHz,50,420,841,49.940546967895365
+U-Systems @10-14MHz,75,630,841,74.91082045184304
+U-Systems @10-14MHz,100,841,841,100.0

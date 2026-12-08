@@ -1,0 +1,5 @@
+fold_index,fold_id,target_scanner,split_path,normalization_path
+0,fold_0_ge_logiq_5_10_12mhz,GE Logiq 5 @10-12MHz,data/splits/fold_0_ge_logiq_5_10_12mhz/split.csv,data/splits/fold_0_ge_logiq_5_10_12mhz/normalization.json
+1,fold_1_ge_logiq_7_10_14mhz,GE Logiq 7 @10-14MHz,data/splits/fold_1_ge_logiq_7_10_14mhz/split.csv,data/splits/fold_1_ge_logiq_7_10_14mhz/normalization.json
+2,fold_2_toshiba_aplio_300_12_14_mhz,Toshiba Aplio 300 @12-14 MHz,data/splits/fold_2_toshiba_aplio_300_12_14_mhz/split.csv,data/splits/fold_2_toshiba_aplio_300_12_14_mhz/normalization.json
+3,fold_3_u_systems_10_14mhz,U-Systems @10-14MHz,data/splits/fold_3_u_systems_10_14mhz/split.csv,data/splits/fold_3_u_systems_10_14mhz/normalization.json

@@ -1,0 +1,7 @@
+target_scanner,mask_level,masked_patients,training_patients,actual_percent
+Toshiba Aplio 300 @12-14 MHz,0,0,794,0.0
+Toshiba Aplio 300 @12-14 MHz,10,79,794,9.94962216624685
+Toshiba Aplio 300 @12-14 MHz,25,199,794,25.062972292191436
+Toshiba Aplio 300 @12-14 MHz,50,396,794,49.87405541561713
+Toshiba Aplio 300 @12-14 MHz,75,595,794,74.93702770780857
+Toshiba Aplio 300 @12-14 MHz,100,794,794,100.0

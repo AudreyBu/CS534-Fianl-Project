@@ -1,0 +1,7 @@
+target_scanner,mask_level,masked_patients,training_patients,actual_percent
+GE Logiq 5 @10-12MHz,0,0,460,0.0
+GE Logiq 5 @10-12MHz,10,46,460,10.0
+GE Logiq 5 @10-12MHz,25,116,460,25.217391304347824
+GE Logiq 5 @10-12MHz,50,229,460,49.78260869565217
+GE Logiq 5 @10-12MHz,75,344,460,74.78260869565217
+GE Logiq 5 @10-12MHz,100,460,460,100.0
