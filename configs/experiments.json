@@ -1,0 +1,20 @@
+{
+  "models": [
+    "deeplabv3plus_fusion",
+    "unetplusplus_fusion",
+    "deeplabv3plus_sequential",
+    "unetplusplus_sequential"
+  ],
+  "default_seeds": [123, 456, 789],
+  "mask_run_order": [0, 100, 25, 10, 50, 75],
+  "image_size": 224,
+  "batch_size": 16,
+  "maximum_epochs_per_stage": 100,
+  "patience": 15,
+  "min_delta": 0.0001,
+  "learning_rate": 0.0001,
+  "weight_decay": 0.0001,
+  "segmentation_weight": 1.0,
+  "dropout": 0.2,
+  "classification_threshold": 0.5
+}
