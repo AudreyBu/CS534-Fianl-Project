@@ -1,9 +1,6 @@
 # BUS-BRA data
 
-The raw dataset is intentionally not stored in this GitHub-ready folder.
-Obtain BUS-BRA under its original license and place its ultrasound images and
-lesion masks anywhere below `data/raw/`. Expected names include
-`bus_0001-l.png` and `mask_0001-l.png`; subdirectories are searched recursively.
+The raw dataset is stored in 'data/raw/', where the entire folder is a direct download of original BUS-BRA dataset. Wilfrido Gómez-Flores, et al. “BUS-BRA: A Breast Ultrasound Dataset for Assessing Computer-aided Diagnosis Systems”. Version 1.0, Zenodo, 13 Mar. 2023, https://doi.org/10.5281/zenodo.8231412.
 
 The fixed study splits are committed under `data/splits/`. To reproduce them
 from the original metadata instead, place `bus_data.csv` in `data/raw/` and run:
