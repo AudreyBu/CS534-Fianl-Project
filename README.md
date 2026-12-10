@@ -1,6 +1,6 @@
 # Four-model BUS-BRA multi-seed experiments
 
-This  comparing four lesion-supervision
+This experiment compares four lesion-supervision
 pipelines on fixed leave-one-scanner-out BUS-BRA splits:
 
 | Model identifier | Segmentation architecture | Diagnosis pipeline |
