@@ -1,6 +1,6 @@
 # Four-model BUS-BRA multi-seed experiments
 
-This is a clean, output-free repository for comparing four lesion-supervision
+This  comparing four lesion-supervision
 pipelines on fixed leave-one-scanner-out BUS-BRA splits:
 
 | Model identifier | Segmentation architecture | Diagnosis pipeline |
@@ -32,8 +32,7 @@ bash server/setup.sh
 
 ## 2. Data and folds
 
-Raw BUS-BRA images are not committed. Follow [data/README.md](data/README.md)
-to place them under `data/raw/`. The fixed study splits are already included.
+The raw BUS-BRA dataset and the fixed study splits are already included in data/raw and data/splits.
 
 Check dependencies, split files, raw image-mask pairs, and all model builds:
 
@@ -168,7 +167,7 @@ python scripts/aggregate_results.py \
 - Classification threshold: 0.5
 - ImageNet initialization and mixed precision by default
 
-Fusion models optimize classification loss plus available-mask segmentation
+Joint models optimize classification loss plus available-mask segmentation
 loss. Sequential models first select a segmenter by source-validation Dice,
 freeze it, and then select the classifier by source-validation patient AUROC.
 Target-scanner data are used only for final evaluation.
